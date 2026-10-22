@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Natura Vini//Salon 2026//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de-natura-vini-2026-saturday@denaturavini.org
+DTSTAMP:20261022T212412Z
+DTSTART:20261212T090000Z
+DTEND:20261212T170000Z
+SUMMARY:De Natura Vini — Salon des vins naturels
+DESCRIPTION:Salon des vins naturels De Natura Vini à Saint-Julien-l'Ars.
+LOCATION:Salle polyvalente\, Saint-Julien-l'Ars (86)\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:de-natura-vini-2026-sunday@denaturavini.org
+DTSTAMP:20261022T212412Z
+DTSTART:20261213T090000Z
+DTEND:20261213T160000Z
+SUMMARY:De Natura Vini — Salon des vins naturels
+DESCRIPTION:Salon des vins naturels De Natura Vini à Saint-Julien-l'Ars.
+LOCATION:Salle polyvalente\, Saint-Julien-l'Ars (86)\, France
+END:VEVENT
+END:VCALENDAR
