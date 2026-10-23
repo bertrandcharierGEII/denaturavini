@@ -335,7 +335,7 @@ def render_page(markdown_text: str) -> str:
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <a class="wordmark" href="#accueil" aria-label="De Natura Vini, accueil">
-      <span class="wordmark-mark" aria-hidden="true">DNV</span>
+      <img class="wordmark-mark" src="assets/grappe.svg" alt="">
       <span>De Natura Vini<small>Salon des vins naturels</small></span>
     </a>
     <nav class="desktop-nav" aria-label="Navigation principale">{links}</nav>
