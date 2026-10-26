@@ -1,21 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" fill="none">
-  <path d="M8 46C4 38 4 28 8 20 13 9 23 4 34 5c7 0 13 2 18 6" stroke="#008f5b" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M35 22c-1-4 2-8 6-11 2-1 4 0 3 2l-4 7 8-8c2-2 4 0 2 2l-7 8 10-5c2-1 4 1 1 3l-9 6 8-2c3-1 4 2 1 3l-8 3c-4 1-8 0-11-3Z" fill="#149b67"/>
-  <g fill="#008f5b">
-    <circle cx="28" cy="24" r="2.5"/>
-    <circle cx="35" cy="26" r="2.6"/>
-    <circle cx="42" cy="25" r="2.1"/>
-    <circle cx="24" cy="29" r="2.1"/>
-    <circle cx="31" cy="31" r="2.6"/>
-    <circle cx="38" cy="31" r="2.4"/>
-    <circle cx="45" cy="30" r="1.9"/>
-    <circle cx="25" cy="35" r="2.3"/>
-    <circle cx="32" cy="37" r="2.7"/>
-    <circle cx="39" cy="37" r="2.3"/>
-    <circle cx="44" cy="35" r="1.8"/>
-    <circle cx="28" cy="41" r="2.2"/>
-    <circle cx="35" cy="43" r="2.5"/>
-    <circle cx="41" cy="41" r="2"/>
-    <circle cx="34" cy="48" r="1.7"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 64 56"
+   fill="none"
+   version="1.1"
+   id="svg16"
+   sodipodi:docname="grappe.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs16" />
+  <sodipodi:namedview
+     id="namedview16"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="4.2142857"
+     inkscape:cx="32.033898"
+     inkscape:cy="28"
+     inkscape:window-width="1440"
+     inkscape:window-height="449"
+     inkscape:window-x="0"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg16" />
+  <path
+     d="M8 46C4 38 4 28 8 20 13 9 23 4 34 5c7 0 13 2 18 6"
+     stroke="#008f5b"
+     stroke-width="2.2"
+     stroke-linecap="round"
+     id="path1" />
+  <path
+     d="M35 22c-1-4 2-8 6-11 2-1 4 0 3 2l-4 7 8-8c2-2 4 0 2 2l-7 8 10-5c2-1 4 1 1 3l-9 6 8-2c3-1 4 2 1 3l-8 3c-4 1-8 0-11-3Z"
+     fill="#149b67"
+     id="path2" />
+  <g
+     fill="#008f5b"
+     id="g16"
+     transform="matrix(0.89695983,0.44211205,-0.49047384,0.99507656,21.005451,-13.491009)">
+    <circle
+       cx="28"
+       cy="24"
+       r="2.5"
+       id="circle2" />
+    <circle
+       cx="35"
+       cy="26"
+       r="2.5999999"
+       id="circle3" />
+    <circle
+       cx="42"
+       cy="25"
+       r="2.0999999"
+       id="circle4" />
+    <circle
+       cx="24"
+       cy="29"
+       r="2.0999999"
+       id="circle5" />
+    <circle
+       cx="31"
+       cy="31"
+       r="2.5999999"
+       id="circle6" />
+    <circle
+       cx="38"
+       cy="31"
+       r="2.4000001"
+       id="circle7" />
+    <circle
+       cx="45"
+       cy="30"
+       r="1.9"
+       id="circle8" />
+    <circle
+       cx="25"
+       cy="35"
+       r="2.3"
+       id="circle9" />
+    <circle
+       cx="32"
+       cy="37"
+       r="2.7"
+       id="circle10" />
+    <circle
+       cx="39"
+       cy="37"
+       r="2.3"
+       id="circle11" />
+    <circle
+       cx="44"
+       cy="35"
+       r="1.8"
+       id="circle12" />
+    <circle
+       cx="28"
+       cy="41"
+       r="2.2"
+       id="circle13" />
+    <circle
+       cx="35"
+       cy="43"
+       r="2.5"
+       id="circle14" />
+    <circle
+       cx="41"
+       cy="41"
+       r="2"
+       id="circle15" />
+    <circle
+       cx="34"
+       cy="48"
+       r="1.7"
+       id="circle16" />
   </g>
 </svg>

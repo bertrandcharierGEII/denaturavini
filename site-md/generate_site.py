@@ -315,7 +315,7 @@ def render_page(markdown_text: str) -> str:
         ("Amis & partenaires", "amis-et-partenaires"),
         ("Infos pratiques", "informations-pratiques"),
         ("Contact", "contacts"),
-        ("Archives", "salons-passés"),
+        ("Archives", "salons-passes"),
     ]
     links = "\n".join(
         f'<a href="#{html.escape(anchor)}">{html.escape(label)}</a>'
@@ -340,7 +340,7 @@ def render_page(markdown_text: str) -> str:
     </a>
     <nav class="desktop-nav" aria-label="Navigation principale">{links}</nav>
     <details class="site-menu">
-      <summary>Explorer le site</summary>
+      <summary>Explorer</summary>
       <nav aria-label="Navigation principale">{links}</nav>
     </details>
   </header>
@@ -350,6 +350,14 @@ def render_page(markdown_text: str) -> str:
   <footer class="site-footer">
     <p>© 2026 De Natura Vini · L’abus d’alcool est dangereux pour la santé.</p>
   </footer>
+  <script>
+    const siteMenu = document.querySelector(".site-menu");
+    siteMenu?.querySelector("nav")?.addEventListener("click", (event) => {{
+      if (event.target instanceof Element && event.target.closest("a")) {{
+        siteMenu.open = false;
+      }}
+    }});
+  </script>
 </body>
 </html>
 """
