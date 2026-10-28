@@ -30,9 +30,10 @@
 
 <!-- VIGNERONS:START -->
 
-<p class="directory-count">34 vignerons et vigneronnes</p>
+<p class="directory-count">35 vignerons et vigneronnes</p>
 <div class="vigneron-grid">
 <article class="vigneron-card"><p class="vigneron-appellation">Alsace</p><h3>Domaine Julien MEYER</h3><p class="vigneron-people">Patrick &amp; Mireille MEYER</p><p class="vigneron-address">14 Route du Vin <br>67680 NOTHALTEN</p><ul class="vigneron-contacts"><li><a href="tel:0388926015">03 88 92 60 15</a></li><li><a href="mailto:patrickmeyer67@free.fr">Email</a></li></ul></article>
+<article class="vigneron-card"><p class="vigneron-appellation">Anjou</p><h3>Domaine de la Grange Aux Belles</h3><p class="vigneron-address">26, l&#x27;ecotière 49610 SOULAINES SUR AUBANCE</p><ul class="vigneron-contacts"><li><a href="tel:0241800572">02 41 80 05 72</a></li><li><a href="https://www.lagrangeauxbelles.eu/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Arbois</p><h3>Domaine RATTE</h3><p class="vigneron-people">Michel-Henri &amp; Françoise RATTE</p><p class="vigneron-address">4 Rue Jean Mermoz, 39600 Arbois</p><ul class="vigneron-contacts"><li><a href="tel:0679283294">06 79 28 32 94</a></li><li><a href="mailto:domaine.ratte@gmail.com">Email</a></li><li><a href="https://www.domaine-ratte.com/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Auvergne</p><h3>La cave à Janot</h3><p class="vigneron-people">Jean Dubien Cécile Routier</p><p class="vigneron-address">MOISSAT Fort de Moissat<br>63190 Moissat</p><ul class="vigneron-contacts"><li><a href="tel:0683136012">06 83 13 60 12</a></li><li><a href="mailto:lacaveajanot@yahoo.fr">Email</a></li><li><a href="https://lacaveajanot.fr/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Aveyron</p><h3>Domaine ROLS</h3><p class="vigneron-people">Patrick ROLS</p><p class="vigneron-address">Le Colombier, 12320 Conques-en-Rouergue</p><ul class="vigneron-contacts"><li><a href="tel:0627802709">06 27 80 27 09</a></li><li><a href="mailto:gaecrols@orange.fr">Email</a></li></ul></article>
