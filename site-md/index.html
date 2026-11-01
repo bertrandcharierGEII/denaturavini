@@ -9,6 +9,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="notice-overlay" id="notice" role="dialog" aria-modal="true" aria-labelledby="notice-title" tabindex="-1">
+    <div class="notice-box">
+      <h2 id="notice-title">Information</h2>
+      <p>Depuis quelques années, les « invitations » au salon ne correspondent plus à leur objectif initial : permettre la <strong>découverte</strong> des vins naturels. Leur numérisation a participé à leur multiplication et au fait qu’aujourd’hui, les entrées « invitées » représentent la majorité des entrées. Cela nous conduirait rapidement à un bilan négatif et à la fin du salon Denaturavini.</p>
+      <p>Ces raisons nous ont donc amenées à ne plus accepter d’invitation, à réduire le coût de l’entrée à 5 € (6 € avant) et à proposer un tarif de 2 € aux moins de 26 ans.</p>
+      <p>Nous vous remercions de votre compréhension.</p>
+      <p class="notice-hint">Cliquez n’importe où pour fermer</p>
+    </div>
+  </div>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <a class="wordmark" href="#accueil" aria-label="De Natura Vini, accueil">
@@ -59,7 +68,7 @@
 
 <!-- VIGNERONS:START -->
 
-<p class="directory-count">35 vignerons et vigneronnes</p>
+<p class="directory-count">34 vignerons et vigneronnes</p>
 <div class="vigneron-grid">
 <article class="vigneron-card"><p class="vigneron-appellation">Alsace</p><h3>Domaine Julien MEYER</h3><p class="vigneron-people">Patrick &amp; Mireille MEYER</p><p class="vigneron-address">14 Route du Vin <br>67680 NOTHALTEN</p><ul class="vigneron-contacts"><li><a href="tel:0388926015">03 88 92 60 15</a></li><li><a href="mailto:patrickmeyer67@free.fr">Email</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Anjou</p><h3>Domaine de la Grange Aux Belles</h3><p class="vigneron-address">26, l&#x27;ecotière 49610 SOULAINES SUR AUBANCE</p><ul class="vigneron-contacts"><li><a href="tel:0241800572">02 41 80 05 72</a></li><li><a href="https://www.lagrangeauxbelles.eu/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
@@ -70,7 +79,6 @@
 <article class="vigneron-card"><p class="vigneron-appellation">Bourgueil</p><h3>Les Maisons Rouges</h3><p class="vigneron-people">Pierre BOREL</p><p class="vigneron-address">37340 CONTINVOIR</p><ul class="vigneron-contacts"><li><a href="tel:0247960415">02 47 96 04 15</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Cabardès</p><h3>Domaine des Quatre Pierres</h3><p class="vigneron-people">Édouard FORTIN</p><p class="vigneron-address">11600 ARAGON</p><ul class="vigneron-contacts"><li><a href="tel:0624275389">06 24 27 53 89</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Cahors</p><h3>CLOS SIGUIER</h3><p class="vigneron-people">Gilles BLEY</p><p class="vigneron-address">Bagat 46800 MONTCUQ</p><ul class="vigneron-contacts"><li><a href="tel:0565369105">05 65 36 91 05</a></li><li><a href="mailto:simon.bley@orange.fr">Email</a></li><li><a href="https://www.clossiguier.com/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
-<article class="vigneron-card"><p class="vigneron-appellation">Canon-Fronsac</p><h3>Château Moulin Pey Labrie</h3><p class="vigneron-people">Bénédicte &amp; Grégoire HUBAU</p><p class="vigneron-address">9, Moulin Pey Labrie 33126 FRONSAC</p><ul class="vigneron-contacts"><li><a href="tel:0557511437">05 57 51 14 37</a></li><li><a href="mailto:moulinpeylabrie@wanadoo.fr">Email</a></li><li><a href="http://www.moulinpeylabrie.com" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Champagne</p><h3>Domaine Gaiffe Brun</h3><p class="vigneron-people">David HENTZIEN</p><p class="vigneron-address">24 rue d&#x27;Avenay<br>51160 Fontaine sur Ay</p><ul class="vigneron-contacts"><li><a href="tel:0650721005">06 50 72 10 05</a></li><li><a href="mailto:champagnegaiffebrun@gmail.com">Email</a></li><li><a href="https://www.champagnegaiffebrun.com" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Cheverny</p><h3>Domaine TESSIER</h3><p class="vigneron-people">Simon TESSIER</p><p class="vigneron-address">La Rue Colin 41700 CHEVERNY</p><ul class="vigneron-contacts"><li><a href="tel:0254442382">02 54 44 23 82</a></li><li><a href="mailto:contact@philippetessier.fr">Email</a></li><li><a href="https://domainetessier.fr/" target="_blank" rel="noopener noreferrer">Site web</a></li></ul></article>
 <article class="vigneron-card"><p class="vigneron-appellation">Chinon</p><h3>Domaine BÉJON</h3><p class="vigneron-people">Claire &amp; Florent BÉJON</p><p class="vigneron-address">2 Les Perrons, 37500 Saint-Germain-sur-Vienne</p><ul class="vigneron-contacts"><li><a href="tel:0632648933">06 32 64 89 33</a></li><li><a href="mailto:cf.bejon@orange.fr">Email</a></li></ul></article>
@@ -274,6 +282,12 @@
     <p>© 2026 De Natura Vini · L’abus d’alcool est dangereux pour la santé.</p>
   </footer>
   <script>
+    const notice = document.getElementById("notice");
+    notice.focus();
+    document.addEventListener("click", () => notice.remove(), { once: true });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") notice.remove();
+    });
     const siteMenu = document.querySelector(".site-menu");
     siteMenu?.querySelector("nav")?.addEventListener("click", (event) => {
       if (event.target instanceof Element && event.target.closest("a")) {

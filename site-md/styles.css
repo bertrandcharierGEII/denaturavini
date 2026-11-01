@@ -622,3 +622,42 @@ summary:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.notice-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+
+.notice-box {
+  max-width: 38rem;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 1.5rem 1.75rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  color: #222;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.35);
+  line-height: 1.55;
+}
+
+.notice-box h2 {
+  margin-top: 0;
+  color: #006b46;
+}
+
+.notice-box strong {
+  color: #006b46;
+}
+
+.notice-hint {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+  color: #666;
+  text-align: center;
+}

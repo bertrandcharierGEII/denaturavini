@@ -332,6 +332,15 @@ def render_page(markdown_text: str) -> str:
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="notice-overlay" id="notice" role="dialog" aria-modal="true" aria-labelledby="notice-title" tabindex="-1">
+    <div class="notice-box">
+      <h2 id="notice-title">Information</h2>
+      <p>Depuis quelques années, les « invitations » au salon ne correspondent plus à leur objectif initial : permettre la <strong>découverte</strong> des vins naturels. Leur numérisation a participé à leur multiplication et au fait qu’aujourd’hui, les entrées « invitées » représentent la majorité des entrées. Cela nous conduirait rapidement à un bilan négatif et à la fin du salon Denaturavini.</p>
+      <p>Ces raisons nous ont donc amenées à ne plus accepter d’invitation, à réduire le coût de l’entrée à 5 € (6 € avant) et à proposer un tarif de 2 € aux moins de 26 ans.</p>
+      <p>Nous vous remercions de votre compréhension.</p>
+      <p class="notice-hint">Cliquez n’importe où pour fermer</p>
+    </div>
+  </div>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <a class="wordmark" href="#accueil" aria-label="De Natura Vini, accueil">
@@ -351,6 +360,12 @@ def render_page(markdown_text: str) -> str:
     <p>© 2026 De Natura Vini · L’abus d’alcool est dangereux pour la santé.</p>
   </footer>
   <script>
+    const notice = document.getElementById("notice");
+    notice.focus();
+    document.addEventListener("click", () => notice.remove(), {{ once: true }});
+    document.addEventListener("keydown", (event) => {{
+      if (event.key === "Escape") notice.remove();
+    }});
     const siteMenu = document.querySelector(".site-menu");
     siteMenu?.querySelector("nav")?.addEventListener("click", (event) => {{
       if (event.target instanceof Element && event.target.closest("a")) {{
